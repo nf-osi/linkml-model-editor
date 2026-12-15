@@ -42,8 +42,9 @@ const DEFAULTS = {
   templateDir: 'modules/Template',
   // enums whose permissible values are the valid `dataType` annotations; null disables that feature
   dataTypeEnums: ['Data', 'MetadataEnum'],
-  // Data Curator App registry to also write when creating a template; null disables DCA registration
-  dcaConfig: 'dca-template-config.json',
+  // Data Curator App registry to also write when creating a template; null disables DCA registration.
+  // Off by default: the NF dictionary deleted its dca-template-config.json (nf-metadata-dictionary 6448b5e).
+  dcaConfig: null,
   // paths considered "model files" for the Changes diff + PR flow; null => derived
   modelPaths: null,
   // one-click build/validate commands ({python} is substituted with the resolved interpreter)
