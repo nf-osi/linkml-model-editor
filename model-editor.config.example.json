@@ -26,8 +26,8 @@
   "//dataTypeEnums": "enums whose permissible values are the valid `dataType` annotations; null disables the dataType feature entirely",
   "dataTypeEnums": ["Data", "MetadataEnum"],
 
-  "//dcaConfig": "Data Curator App registry to also update when creating a template; null disables DCA registration",
-  "dcaConfig": "dca-template-config.json",
+  "//dcaConfig": "Data Curator App registry to also update when creating a template, e.g. \"dca-template-config.json\"; null (default) disables DCA registration",
+  "dcaConfig": null,
 
   "//modelPaths": "paths treated as model files for the Changes diff + Create-PR flow; omit to derive from sourceDirs + sourceFiles + dcaConfig",
   "modelPaths": ["modules", "header.yaml"],
